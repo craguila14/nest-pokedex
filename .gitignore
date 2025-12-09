@@ -1,3 +1,4 @@
+.env
 /mongo
 # compiled output
 /dist
